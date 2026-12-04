@@ -1,61 +1,120 @@
 <!DOCTYPE html>
-<html lang=en>
+<html lang=is>
 
-<title>Neptúnus</title>
-<meta charset=utf-8>
-<meta name=viewport content="width=device-width">
-<meta name=description content="The personal homepage of Neptúnus Egilsson, web-designer">
+<head>
+  <title>Neptúnus</title>
+  <meta charset=utf-8>
+  <meta name=viewport content="width=device-width">
+  <meta name=description content="The personal homepage of Neptúnus Egilsson, web-designer & programmer">
 
-<link rel=stylesheet type=text/css href=style.css>
+  <style>
+    header {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      align-items: flex-end;
+      column-gap: 1em;
+    }
 
-<link rel=icon type=image/vnd.microsoft.icon sizes=16x16 href=./favicon.ico>
+    header h1 {
+      display: grid;
+      margin-block: unset;
+      text-wrap: balance;
+    }
 
-<main>
+    header h1 {
+      font-size: 1.75em;
+      font-weight: normal;
+    }
 
-<div class=card>
-<h1>http://ne.ptun.us/</h1>
-<p>
-  Hello.
-  You've found my little corner of the world wide web.<br>
-  I'm Neptúnus.<br>
-  Among other things, I'm a programmer and web-designer.
-<p>
-  Send me an email if you'd like to get in touch, at <a href=mailto:n@ptun.us>n@ptun.us</a>;
-  or look at my <a href=https://github.com/neptunus>github profile</a>
-  if you're interested in my code.
-<p>
-  If you're into social media, I have an account on <a href=https://twitter.com/ptunus>twitter</a>.
-<details>
-  <summary>a little about me</summary>
-  <p>
-    I'm a front-end web-developer by trade,
-    employed at <a href=https://www.gangverk.com>Gangverk</a>, a digital transformation agency—but
-    I went to art school and graduated from that
-    before I decided to get serious about programming.
-  <p>
-    I was always fascinated by computers growing up,
-    and my fascination grew into a passion for the web in particular;
-    as a platform for humans to connect,
-    and to share,
-    and to experiment, to create
-    and to scream into a place where anybody could hear—if they were listening.
-  <p>
-    My mentor in the ways of the web was my childhood friend <a href=https://hdor.is>Halldór</a>.
-    He taught me and included me in his projects,
-    without which I don't know if I would have ended up where I have.
-  <p>
-    Before computers took over my brain, I thought I would become a writer.
-    Of course, it's never too late.<br>
-    If ever I write something I think is worth sharing with the world,
-    I'll put it up here.
-  <p>
-    I was born in Reykjavík, which makes me Icelandic.
-    However, my allegiance is to the human race.
-    I wish we could be better to one another.
-  </details>
+    header img {
+      align-self: center;
+    }
 
-  <footer>
-    <span class=icon>✌︎</span>
-  </footer>
-</div>
-</main>
+    footer {
+      border-block-start: 0.1px solid gray;
+    }
+
+    main {
+      max-width: 75ch;
+    }
+
+    body {
+      padding: 2ch;
+    }
+
+    h1 {
+      letter-spacing: 0.015em;
+    }
+
+    p {
+      letter-spacing: 0.015em;
+      margin-block: 1.5em;
+      line-height: 1.2;
+    }
+
+    a:is([href^=mailto], [href^=tel]) {
+      font-family: sans-serif;
+    }
+
+    address ul {
+      list-style: square;
+      display: grid;
+      grid-template-columns: max-content auto;
+      column-gap: 2ch;
+    }
+
+    address li {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: subgrid;
+    }
+  </style>
+
+  <link rel=icon href=./favicon.ico>
+
+</head>
+
+<body>
+  <main>
+
+    <article>
+      <header>
+
+        <img alt="andlitsmynd höfundar" src="./headshot.jpg" width=100 height=100>
+
+        <h1>
+          Neptúnus Egilsson <small>er reykvískur forritari; sérhæfður í vefsíðugerð.</small>
+        </h1>
+
+      </header>
+
+      <p>Frá 2021–2026 vann ég fyrir Gangverk við þróun á nýjum vefsíðum fyrir Lindblad Expeditions og A&E. Þar þjónaði
+        ég
+        hlutverki vefforritara, sérfræðingi í vefumsjónarkerfum, hönnuðar á gagnalíkönum o.fl. Fyrir það kom
+        ég að alls konar smærri verkefnum sem forritari til leigu; innri vef Maclands, heimasíður fyrir ýmis fyrirtæki,
+        og
+        pixel-art andlita-generator fyrir Daða Frey svo eitthvað sé nefnt.</p>
+
+      <p>Á meðan ég er á milli vinnustaða er ég í senn að einbeita mér að eigin verkefnum og að reyna að átta mig á
+        því hvar ég stend í stórbreyttum stafrænum heimi. Þrátt fyrir tilkomu LLM-bundinnar gervigreinar finnst mér
+        mikilvægt að við gleymum ekki eigin hæfileikum og rökhugsun. Áróðurinn er mikill þessa dagana.</p>
+
+      <p>Mest hef ég áhuga á að þróa og framleiða hugbúnað til gagns, með húmanisma að leiðarljósi. Ég hafna
+        auglýsingamenningu, ofneyslu, ofsahraða og þessum hversdagslegu brotum á friðhelgi einkalífs sem tíðkast
+        í tækniheimi nútímans.</p>
+
+      <footer>
+        <address>
+          <ul>
+            <li>Sími: <a href=tel:+354-666-6543>666-6543</a></li>
+            <li>Póstur: <a href=mailto:n@ptun.us>n@ptun.us</a></li>
+          </ul>
+        </address>
+      </footer>
+
+    </article>
+
+  </main>
+</body>
+
+</html>
