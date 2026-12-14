@@ -56,10 +56,16 @@
       font-family: sans-serif;
     }
 
+    @media (pointer: coarse) {
+      li a {
+        padding-block: 0.4em;
+      }
+    }
+
     address ul {
       list-style: square;
       display: grid;
-      grid-template-columns: max-content auto;
+      grid-template-columns: repeat(2, max-content);
       column-gap: 2ch;
     }
 
@@ -67,6 +73,7 @@
       grid-column: 1 / -1;
       display: grid;
       grid-template-columns: subgrid;
+      align-items: center;
     }
   </style>
 
@@ -80,7 +87,8 @@
     <article>
       <header>
 
-        <img alt="andlitsmynd höfundar" src="./headshot.jpg" width=100 height=100>
+        <img alt="andlitsmynd höfundar" src="./headshot.jpg" width=100 height=100
+          srcset="./headshot.jpg 1x, ./headshot-2x.jpg 2x, ./headshot-3x.jpg 3x">
 
         <h1>
           Neptúnus Egilsson <small>er reykvískur forritari; sérhæfður í vefsíðugerð.</small>
